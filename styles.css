@@ -1,0 +1,10 @@
+/* 只模糊标记的元素 */
+body.edge-blur-active .edge-blur-target {
+  filter: blur(8px) !important;
+  transition: filter 0.3s ease;
+}
+
+/* 鼠标悬浮时移除模糊效果 */
+body.edge-blur-active .edge-blur-target:hover {
+  filter: blur(0px) !important;
+}
